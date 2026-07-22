@@ -1,0 +1,4 @@
+openai
+numpy
+sentence-transformers
+scikit-learnc

@@ -1,0 +1,6 @@
+Yazılım Gereksinim Analizi, kullanıcının sistemden ne beklediğini belirleme ve fonksiyonel olan/olmayan gereksinimleri çıkarma sürecidir.
+Şelale (Waterfall) Modeli; gereksinim, tasarım, kodlama, test ve bakım aşamalarının ardışık ve doğrusal olarak ilerlediği geleneksel bir yazılım süreç modelidir.
+Çevik (Agile) Metodoloji, değişen gereksinimlere hızlı uyum sağlamayı hedefleyen, yinelemeli (iterative) ve müşteri odaklı bir yazılım geliştirme yaklaşımıdır.
+Scrum, Çevik modelin en popüler çerçevesidir; süreçleri 'Sprint' adı verilen 1 ila 4 haftalık kısa döngülere böler ve günlük 'Daily Scrum' toplantıları içerir.
+Yazılım Kalite Güvencesi (SQA), yazılımın belirlenen standartlara ve kullanıcı beklentilerine uygun olarak geliştirilmesini sağlayan sistematik süreçlerin bütünüdür.
+Nesneye Yönelimli Programlama (OOP) ilkeleri şunlardır: Kapsülleme (Encapsulation), Kalıtım (Inheritance), Çok Biçimlilik (Polymorphism) ve Soyutlama (Abstraction).
